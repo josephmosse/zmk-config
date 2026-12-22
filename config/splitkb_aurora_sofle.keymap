@@ -11,6 +11,11 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/outputs.h>
 
+/* Libere D1 (P0.06) pour le CS du nice!view : pas de LED RGB */
+&spi3 {
+    status = "disabled";
+};
+
 #define LOWER 1
 #define RAISE 2
 
